@@ -21,7 +21,25 @@ ClubGest es una aplicación **Windows Forms** que **consulta** proyectos, evento
 
 ## 🎬 Vista rápida
 
-No hay capturas: la aplicación necesita una instancia de SQL Server con la base restaurada. Flujo de uso:
+Capturas con la base de `BD_ROTARY.bak` restaurada. No se muestran las pantallas de socios, voluntarios ni beneficiarios porque contienen datos de personas.
+
+<p align="center">
+  <img src="docs/screenshots/bienvenida.jpg" width="850" alt="Menú principal" /><br/>
+  <sub>Menú principal</sub>
+</p>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/proyecto.jpg" width="420" alt="Proyectos" /><br/><sub>Proyectos</sub></td>
+    <td align="center"><img src="docs/screenshots/eventos.jpg" width="420" alt="Eventos" /><br/><sub>Eventos</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/finanzas.jpg" width="420" alt="Finanzas" /><br/><sub>Finanzas</sub></td>
+    <td align="center"><img src="docs/screenshots/recursos.jpg" width="420" alt="Recursos" /><br/><sub>Recursos</sub></td>
+  </tr>
+</table>
+
+Flujo de uso:
 
 ```text
 Program -> FrmBienvenida (menú principal)
@@ -85,7 +103,7 @@ SQL_ROTARY.sln
 | SQL Server / Express | Con `BD_ROTARY` restaurada desde `BD_ROTARY.bak` |
 | NuGet | `FontAwesome.Sharp 6.6.0` (se restaura solo) |
 
-1. Restaura `BD_ROTARY.bak` en tu instancia de SQL Server (SSMS: *Restaurar base de datos*). No verifiqué la restauración ni el esquema al escribir este README.
+1. Restaura `BD_ROTARY.bak` en tu instancia de SQL Server (SSMS: *Restaurar base de datos*). La restauración se comprobó en SQL Server 2025.
 2. Configura la conexión en `SQL_ROTARY/App.config` o con variables de entorno (tienen prioridad).
 3. Abre `SQL_ROTARY.sln` en Visual Studio y ejecuta, o compila:
 
